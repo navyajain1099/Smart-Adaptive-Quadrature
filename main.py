@@ -215,11 +215,11 @@ def step4_plot(train_losses, val_losses, results):
     return [p1, p2, p3]
 
 
-# ── Entry point ─────────────────────────────────────────────────────────────
+# -- Entry point -------------------------------------------------------------
 if __name__ == "__main__":
-    print("\n" + "█" * 65)
-    print("  NN-GUIDED ADAPTIVE QUADRATURE  —  Full Pipeline")
-    print("█" * 65)
+    print("\n" + "#" * 65)
+    print("  NN-GUIDED ADAPTIVE QUADRATURE  --  Full Pipeline")
+    print("#" * 65)
 
     X, logC, logA = step1_generate_data()
     model, tr_loss, val_loss = step2_train_model(X, logC, logA)

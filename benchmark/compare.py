@@ -152,7 +152,7 @@ def benchmark_all(model, budget=200, tol=1e-6, verbose=True):
     for fn in TEST_FUNCTIONS:
         if verbose:
             print(f"\n  [{fn['category'].upper()}] {fn['name']}")
-            print(f"  {'─' * 50}")
+            print(f"  {'-' * 50}")
 
         true_val = compute_true_integral(fn)
 
